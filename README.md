@@ -1,4 +1,4 @@
-## Hi there 👋
+I'm interested in software development and data analytics
 
 <!--
 **KaranRay003/KaranRay003** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
